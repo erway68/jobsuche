@@ -1,8 +1,8 @@
 {
- "aktualisiert": "2026-12-03T03:50:23.812Z",
+ "aktualisiert": "2026-12-04T05:14:25.268Z",
  "tage": 30,
- "roh": 2969,
- "anzahl": 33,
+ "roh": 2964,
+ "anzahl": 32,
  "fehler": 0,
  "stellen": [
   {
@@ -603,27 +603,6 @@
    "homeoffice": null,
    "vertragsdauer": "UNBEFRISTET",
    "externeUrl": "http://www.arbeitsagentur.de",
-   "remoteMoeglich": true
-  },
-  {
-   "refnr": "11070-1305182-3-S",
-   "titel": "Intern Regulatory Affairs Germany (f/m/d)",
-   "beruf": "Betriebswirt/in (Hochschule)",
-   "arbeitgeber": "HypoVereinsbank - UniCredit Bank GmbH",
-   "ort": "80634 München",
-   "region": "BAYERN",
-   "veroeffentlicht": "2026-11-03",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": true,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/11070-1305182-3-S",
-   "bekannt": false,
-   "abfrage": "Regulatory Affairs / bundesweit",
-   "kategorie": "bundesweit",
-   "beschreibung": "Intern Regulatory Affairs Germany (f/m/d) General information Job ID 114664 Area Identity, Communication & Public Affairs Start Date 1.12.2026 Contract Temporary Working Time Model Full-time Location(s) München | Join our diverse and multi-disciplinary Regulatory Affairs team in Germany for a deep dive into the world of managing the relationship with the banking supervisory authorities. Be part of our global network and profit from an extensive range of areas in practical banking supervision where you can contribute: Coordination of supervisory requests and surveys, managing daily communication with regulators, coordinating supervisory audits and on-site inspections. What you can expect from us In our motivated team you can contribute to our daily supervisory management: - Support the team in daily requests by banking supervisory authorities - Assist the team in supervisory audits and on-site audits where we have the role as Project Management Office (PMO) - Support the meeting preparation of workshops and other exchanges with the Joint Supervisory Team - Perform researches and analyses on ad hoc topics with regulatory background What we expect from you - Currently enrolled and enrolled during the whole period of the internship in an university in a relevant field such as economics, law or a related discipline - Strong interest in banking regulatory topics and banking supervision - Very good written and spoken English as well as German - Strong analytical skills and openness to deep dive into complex new topics - Excellent communication and organisational skills Our offer to you • #UnleashYourPotential - With us, you are guaranteed a steep learning curve. In your multifaceted internship, you can supplement your theoretical knowledge from your studies with practical insights and thus find out where your passion lies. • #EnjoyNetworking - From day one, you will be part of a vibrant community and a great team that supports each other. In addition to your day-to-day job, numerous events await you where you can make contacts in all areas and divisions of the bank. • #BalanceYourLife - Digitization and flexibility shape our modern working world. Design your working life with flexitime the way it suits you best: Whether in the office or remotely. • #MakeInnovationHappen - FinTechs, Big Data, Bitcoins: Banking is evolving rapidly. Actively shape the digital transformation of one of the most change-driven industries by contributing your fresh perspective and innovative ideas. • #LiveOurCulture - We don't just accomplish our work, but experience and shape it together. As a real team, we communicate at eye level #CallMeByMyFirstName, value every opinion and are convinced that success is based on people empowerment. • #EmpowerCommunitiesToProgress - We are committed to sustainable and social values: Social Impact Banking and Sustainable Finance are part of our DNA. Because for us, creating value means more than just creating financial value. • #ComeAsYouAre ",
-   "arbeitszeit": "Vollzeit",
-   "homeoffice": false,
-   "vertragsdauer": "KEINE_ANGABE",
-   "externeUrl": "http://www.jobstairs.de",
    "remoteMoeglich": true
   }
  ]
