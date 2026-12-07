@@ -1,10 +1,30 @@
 {
- "aktualisiert": "2026-12-06T13:30:15.442Z",
+ "aktualisiert": "2026-12-07T15:20:45.371Z",
  "tage": 30,
- "roh": 2949,
- "anzahl": 29,
+ "roh": 2948,
+ "anzahl": 30,
  "fehler": 0,
  "stellen": [
+  {
+   "refnr": "13635-1fa2e971_JB5302381-S",
+   "titel": "Werkstudent*in (all gender) IT Security / Informationssicherheit",
+   "beruf": "Informatiker/in",
+   "arbeitgeber": "usd AG",
+   "ort": "63263 Neu-Isenburg",
+   "region": "HESSEN",
+   "veroeffentlicht": "2026-12-07",
+   "art": "PRAKTIKUM_TRAINEE",
+   "vollzeit": false,
+   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1fa2e971_JB5302381-S",
+   "bekannt": false,
+   "abfrage": "Werkstudent / Frankfurt am Main",
+   "kategorie": "region",
+   "beschreibung": "Werde Teil des TeamsArbeite mit den klügsten Köpfen unterschiedlicher Disziplinen der IT Security zusammen und sammle neben Deinem Studium vielfältige Praxiserfahrungen. Werde Teil eines unserer Teams, erlerne professionelle Skills und Methoden im Consulting Umfeld und entwickle Dich inhaltlich wie persönlich weiter!",
+   "arbeitszeit": "Teilzeit vormittags, Teilzeit nachmittags, Teilzeit abends",
+   "homeoffice": false,
+   "vertragsdauer": "KEINE_ANGABE",
+   "externeUrl": "www.jobexport.de"
+  },
   {
    "refnr": "12465-1637378-2-S",
    "titel": "Werkstudent (w/m/d) Qualitätsmanagement & Digitalisierung",
@@ -16,15 +36,9 @@
    "art": "PRAKTIKUM_TRAINEE",
    "vollzeit": true,
    "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1637378-2-S",
-   "bekannt": false,
+   "bekannt": true,
    "abfrage": "Werkstudent Qualitätsmanagement / bundesweit",
-   "kategorie": "remote",
-   "beschreibung": "**Gemeinsam machen wir den Unterschied** **Siemens Mobility** ist ein eigenständig geführtes Unternehmen der Siemens AG und seit über 160 Jahren ein führender Anbieter im Bereich Mobilität. Zu unserem Kerngeschäft gehören Schienenfahrzeuge, Bahnautomatisierungs- und Elektrifizierungslösungen, schlüsselfertige Systeme sowie die dazugehörigen Serviceleistungen. Wir waren schon immer sehr innovativ, um Reisen schneller, sicherer und komfortabler zu machen. Heute brauchen wir neue Lösungen für neue Herausforderungen wie den Klimawandel und weltweit steigende Bevölkerungszahlen. Das ist es, was uns antreibt. Deshalb gestalten wir Mobilität mit Leidenschaft und sind immer einen Schritt voraus. Durch Digitalisierung machen wir Infrastrukturen intelligent und schaffen Möglichkeiten, die uns nachhaltig und nahtlos von A nach B bringen. Unsere über 40.000 Mitarbeitenden sind Pioniere im Mobilitätswesen, die dabei helfen, die Welt in Bewegung zu halten. **Was trägst Du bei?** Als unser neuer Werkstudent (w/m/d) arbeitest Du in der Abteilung Qualitätsmanagement innerhalb des Business Excellence Bereiches mit. - Hierbei erstellst und überarbeitest Du nutzerfreundliche Business Intelligence Dashboards und aktualisierst die Datenbasis. - Du unterstützt das Entwicklungsteam bei der Weiterentwickelung eines Quality IT-Systems (Beschreiben der User Stories/Change Requests/Bugs, Abklären von Rückfragen, Vorbereiten und Durchführen von User Acceptance Tests). Zudem arbeitest Du im Scrum Team mit. - Ferner assistierst Du uns bei der Analyse und Erstellung von weiteren Lösungen zur Digitalisierung z.B. mit Low Code Applikationen und dem Einsatz von KI. **Was bringst Du mit?** - Du studierst in der Fachrichtung Informatik, Ingenieurwissenschaften oder Wirtschaftswissenschaften und befindest Dich mindestens im 3. Fachsemester - Zudem stehst Du uns für ca. 16-20 h/Woche zur Verfügung. - Ferner hast Du bereits Erfahrungen durch Werkstudententätigkeiten oder Praktika sammeln können und bist offen für neue Aufgaben. - Im Umgang mit Microsoft Office fühlst Du dich sicher. - Erfahrungen mit Power BI sind erwünscht. - Du hast sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift. **Was bieten wir Dir?** Inklusion & Vielfalt Bei Siemens Mobility setzen wir uns engagiert für Gerechtigkeit und Gleichberechtigung ein. Vielfalt bereichert unser Team und fördert innovative Lösungen. Wir freuen uns über [Bewerbungen von Menschen mit Behinderung](https://www.siemens.com/de/de/home/unternehmen/jobs/arbeiten-bei-siemens/jobs-ohne-barrieren.html). Mobiles Arbeiten /Remote Working Bei uns hast Du die Möglichkeit, hybrid zu arbeiten. Das bedeutet, dass Du zu einem erheblichen Anteil mobil tätig sein kannst. Dies haben wir durch eine Betriebsvereinbarung offiziell geregelt. Attraktive Konditionen Bei uns erhältst Du eine attraktive Vergütung. Du startest mit 15,17€ je Stunde und erhältst ab dem 7. Monat 19,36€ pro Stunde. Eine Übersicht über unsere Benefits findest Du [hier](https:/",
-   "arbeitszeit": "Vollzeit",
-   "homeoffice": false,
-   "vertragsdauer": "KEINE_ANGABE",
-   "externeUrl": "www.siemens.de/jobboerse",
-   "remoteMoeglich": true
+   "kategorie": "remote"
   },
   {
    "refnr": "10001-1004089734-S",
