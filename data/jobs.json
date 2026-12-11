@@ -19,7 +19,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10",
+    "datum": "2026-12-11",
     "hinweis": "Seite blockiert automatische Prüfung"
    }
   },
@@ -33,7 +33,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10",
+    "datum": "2026-12-11",
     "hinweis": "Seite blockiert automatische Prüfung"
    }
   },
@@ -47,7 +47,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -60,7 +60,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -73,7 +73,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -86,7 +86,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -99,7 +99,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -124,9 +124,10 @@
    "iv": "cQF0Ih5zWGiukU+F",
    "ct": "qeAe7thodSw4f4F08Muf2b+hdgDSGfqFB6S4o+yjay8CnLoxDNl4sxFbMgexSO1j/0soWpBHp6qgNwvpj9imfJBuV8Tl66355n1SdJh+Km2Gtoq0HUPyutwq8GGkhSZyICD/5bjRVDnAVQhdCU22eU9HWKDLx6IuyIf72VwpUgp/DiAnYruIWR+qbidy6kEXJQ/TUZqPUqwRPM6Xe+u2BuI5oJXpQmCv7OXlKJipk1sDHDKyErELFvLTKYjiuOh919W0YHGYdKf7PRmL+4k+uHT1ETcW7NZEPIS2KVrFtNxwT7lgjbFF/yuZ4is6kgFPXB0bjwRhX5+CBnoTnX7h63DZk2Rt8xNbMt+WUYJu8EhyyuH2gnVXCOd07nlt7LTaHhz9D6PxogwiosO1PznjIIMQMARU/FnJLEB3ZTrVqGKOSgYrlDZJbx4DRU+sj4pRgrrBBJ3Ywu00QXPb/LTpucrFIkwi6VaRLfKj5ksooR00fJ7NB6z8SWbMh8ynFaA/R1LRUTPUyQzclV09MdYnNVyXZQ38bUTVYc6XHHT2VZCNARp763tlfVgfRlx9XKkywfsbQpX9p4LuMA0Hi4k1GIdGGlnnGN0tsgfhInsCajIop7HUc7g61Dd6Hk5pJlMk6q16N47mxNBZr6YHRJoi/IrLPNPu9/Guvsse880wFh7COPpf4JQ7Nlv+uDZxhD8Pl/OTbgZruFAJ3g9bDR0dPe2WsjA+26/vwQsySs3gQdhxtHiGsG9irkxFo8WZMWEPFzpWmSVv6ryo0apjq5gLskhbv1YvGuxcBHp+xMsATKjbYxd6RPuCjKUKXqjyh8kpsGYV6OIvytIzfeowlD9Od6dBk3BoVwcJJGOWCl2zCVYfS2bBqtE6+lq73owX1Wx2PMu2SsirRRFVsX5ZV3lN9zOeRAltzypuQynVetB6RCIsC23v0E4HywI4zGPE8iF4PAO1OdhwvPeDhv7qXQGT0e5SQZBmE/I4XU/61N8nEVqPPipbRS3vCmBij043L2Pe/7oLrcFFRME7Hc12klCf+o7j9al0J+PY2RjsPKFwMF6S9rZiDxdpMRGiDlE49Lrx4ZX4EFA1MiNB8yPpzYip/SvAAVDkEZ4xb478X1e5hd7djU0UIcC9cR2fl3byO+mTh6vp8rZTpShmpoXOXzjhr9e8IzLlw+BmYgFPY8QSC1yw216pAlMvX3goRCNrHBqg9AyMZWi1zWN0AKwxOpVRrZoiwfU3Qx3t1MWNKpwOfKnwGLA75fnIVhb7Vn7KDosyK6mMNNIyMdbt6ir/CYZWhRBK8Bz9wAEtKDjo9j7AGDkltuanx7NLOE0y2A8NApim3LYm8iv50938GK4gXGu7gafZ+6IU0fKThHWd9KP4oImVNkMqh28JWuMWNMNjrGWk5ony5ubCJ9p196keCLXmLiAPpyGJrevxTbAxZO6qDSlHe6YAnzEm",
    "pruefung": {
-    "status": "ok",
-    "fehl": 1,
-    "datum": "2026-12-10"
+    "status": "abgelaufen",
+    "fehl": 2,
+    "datum": "2026-12-11",
+    "seit": "2026-12-11"
    }
   },
   {
@@ -139,7 +140,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -180,7 +181,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -193,7 +194,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -220,7 +221,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -233,7 +234,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -288,7 +289,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -301,7 +302,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -314,7 +315,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -327,7 +328,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-10"
+    "datum": "2026-12-11"
    }
   },
   {
@@ -338,9 +339,10 @@
    "iv": "bKsZ5366s08/kukk",
    "ct": "ECbtmOhlaDvJuDDwFUyRrVvooqgyFpvSJBF54xqUd9SwZu76e87LqQayUUCrH3+Rnph7is/CP2+MU7Lfohq0UntzeCU4L758PQ6H3V6mEG49O4kA0u7cNHoTCZuL/3poIl80qdaEmE5MFAKJmsLqOUjdHd98XPeXHMsFalM3Ljib28o+WBXTXUPTdqTPF/vhMeje/KlNeRpZtxlpXOOGnEXz2urgziV3VsscG5uyUgSQqdg7JDG3SncpWD5JC3yTxWpr0LjU37kZ47DLsFmwKoxgMeo7nxE9Vb4uCTFOONAP0Ygf6Wp3apkngPhPE8EHIw48SLoy18axaLj1SLMtRbqt85YshW0jr5YfTkfGhlknzbM/xzwar2z34kEAgMShwkQVzHJMW+qjGqWCPcSa18dqZkBeUJJ7h/ZYSevnFwdCfAhFOnb3mtIPaBVg47lS64lVhvVrJlCIm3beBdKaQqQsPwSyi311tM3x4a+okpiN2H0Kzc7PfTMOk7uU5EpJ0z+cKycjgZpvIpB2H6VvGo/Js1W7/+sFWpAn54pEA0UPVhINo4LHSan82kH3+qXsufTD7j8jQ8WmVY1QjXu8Phx3S6RJh9JPPgXPvL1mv4xiMtqkREzcW4IRzLqle9bY+cWmv9L9uefs8IB+UheFKg0/9OJiuE9LaEhSF4ve//qWLOaUgmA2CHrfL0HhuWjEczJWQsRhtm36VhfaKEiZe54+bYzOy49iCP61SMdYDKdhQ7sYdGw7jBKZpg+S2nimKlL0fHSDz8sO9pD4pIsc+N/zNkCFusDJx3bIfO18OY62jBIz86htmqL16/ExYTSRNxYOwWnIn+YlMpqx4J/ClIkelxAUJN8kd9YP4YtfQWdbq8RwzwYWRGitO0jfvqyPY1+aJeBfp2DMwJRLGRcSTnNs6w9pLuou+38GmGePLe9DPIAXsgHTc0gBxqNmD6UPwdZjDcFO0GdmxjqrRUTyHCK77JKiav8Aksygq+0eTplA23C0rvUwLnol03xYojxG4bA6kZY1iu4Ydtxd2OIpgVRxdiPA8wm1pvsbRWlnhH6YEpc9H7gnUdmTH8xmWEV8PKS8ST/in8x2D2r+XE1iryT5dvgVDuyjoA2ERDzwDxoHjGIjDasxR1mfLakDuAzY6nwLc4Tv5/pa0oX5JCj86VCigc55RB5xdS5ZnlSmj4auoN+FvyT7g9MHBbb0C8Ljg9hykx82+5KZyXSwWbFKlWV8DvpvlNQlQBykHq3Fq3YniI3JNEgGuH3LsIDROmxT9y7SaG3eZLZ/S9Q0P6PdF1CAuqeYFasyAlKpZBw/L3t8lUyxuDfgZ39LNVmlmQAbvKhSMMzHATx8smibjd8fm44m/9Gtqzh9lCneFwco9T9UemLSLVbPTU6oMFPiwXfYBnevlDN3rHeEDTMoFIKO5EtJiM7CIknUiMczhHXXO982dMxoZhBI2ihuF5cYTjQ56eYuwPywJB+GMFAmqtqnqx11sYxe8RiDqOx74T1eCBqP1vTyIshKojr0yOi4LrFNP/bO9NPOhloEPie+Gnsft8MuK+r8FEyL1OxOQpiHbicRmdGIdyAQYyPEQIKf9+qX3pk9fru8/+4/Om5Q1W6lPVOeKtpH+gRLMTZuOBi08vZGcc0qAXV5o/6NXNCUQfxBnhw+IkRlgLwVxFCEtS4TXEtprrx1v6lt6XT9zTvwVgK24XZ/8cLvhGzj84f0IKoCJQRJbl/qC4yq42SAjkbe0vLiDUQAsj1hR1tgtFE3zkEvtjY2Kxp5UEEFKO2WW9d9kL94dgwHn9tb9A==",
    "pruefung": {
-    "status": "ok",
-    "fehl": 1,
-    "datum": "2026-12-10"
+    "status": "abgelaufen",
+    "fehl": 2,
+    "datum": "2026-12-11",
+    "seit": "2026-12-11"
    }
   },
   {
@@ -349,7 +351,12 @@
    "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12952-2026_1820914-S",
    "wk": "ZO14WKpduz2Ra2CsooMbgPjRBZNB8wkRG/yKxZblqxSHdlRjykJ8WEIRhnzETEX8vVyYlyWlM2GIFglnH1DbWm+h7rrH6a/3df0Z+Z+C5oXhcfLKJKkIHxt2hcISRx/mujXVJuG6R928d687gqDnY8m3lI8hI7s65h+8A1b1evw00EQAQ049/7ZhN5Wja8jrQ5nUENFyGuttQrD0AOIXJfR7N978rzVYvyTsXtyF+DVNoKk1Y51MpM7Y/2wwbsM99z+quuUqYBasR/mCqtSI+udxkg37S6xk+PBfEZscaSN0Y3MjiTS1t3pgi9PmBYG6N6n9ip+SK9nsGeiLLpG34Q==",
    "iv": "q78n0tNSgbNgy1ZQ",
-   "ct": "OQL++6vmI3q5mURx6RNo5e6HJKDkaGjv40jKNtuzzTLnTDoKV73NgEfvBZ5WU897dK90elWacLl8mbqmPivqdgt5jR5h/DmMh67f00TwTafSJhYY6BNUgNxhpyyU7VsXNYC7B7A4FEumozyFKo6o3AbtGNGh7ckkEGeqPV1Xkj3ti/bmyTVcbetVKebm5Ke08e5bR4EelU8YlBoZrEGZR4qGWJWvPLheCgFAC0iIYaNbB6NyrJzQ0SR3S2yGGSyvwbA+tullfIyGsSAVK8qWGQkZEuW1hm5d2kytVCS7KCDT31hwhwvok8Bvhm6jiM4s5jDnBYjfc7NRfPSuj4O7kR6GvKfzrX/eBNu6sdzTTPDfuUxpGn8fJaoiEy7VN6LDYKoY5/AnRWD9Ua2J8CdVXINF9fUsUzdnfzoMnqAnp/ou5eLqRFNqTmC9iq/MP7fmv9HvCBKb1lntYqxup4Ys97W31WoLm0tgTyr1crxxRdqBQa9e9qwXYxTybLJ3+mEBTRHUF3utYlMiLerX3EF8rtsxROOQDPpuIPDKAKd9lsWh2fm1AOdA9uTs/sCPbr9ijbcwelhBzpw7+p7GvVWFTQFl5xrxTa+6IKT0ZEVGtZ/mSd+z5UG2nT1DnTHRju+foFR3g7EkgZDb1f/n6fs3M/p898unB+2Q5OLGf6Xu65nkryLwLufAde3MaCwUeSpZiGCruAugqx9iwGkQOWcYW1/0td3TGU84wsDcikHo7IMvhl5nUH9tEg+hvjKPrJ5Yl4LvQHXSHQ4o2/FZH5nMRcWoVr6iCRVv8GJMVXwjLsULy01ttaqi4oMZPga3MbDyjbayJtPp2uXwVLX6ocfq5GLxwTidfctjryfAV+BdOGyLbw8BUtdvfmjq/ACtqyQMXK24ITlqAm/P5++xxL4fgPbSpX3OJzBSe9K5A73eeZSDBHbmSjrUHTW6xTfG3+7c3IWHN9hjW6N8BpKbT12N2C1priso4cey+/nEKJFi7WBh4+gC587+7HpB7dPTAzkZvUNa3/sf0VnzlSUnnxIZYZ7Oi99oYuQ4bjELCKxYPasY3EMYRFO5j8LUhoCuN0yuh3bY6OpiyHzdPxilDMITCQSobmrTXjpPofF7ppwyBPPp4F5XjXN37xf2xd6GPPilxne6VAJ+4v2XdMof273UJS+yE/JbMrsOCNGgU9KVbZiJ8RHKwHCPD+rJA3lHYtaCTWDFsfqyjcL+//Yt6XKvuH/KHXCshn2RyjSAhbtln/a/ZE4HKJsV1y/M3yc3BqKt4nHDKiNbFzPTO5aMYuoP0liP9MeqcSfLq9hadPy+byDwXH961MXuTsYYPos6LCPIMwV9zblvU1wGCeAEth3X7B8tAFGeK+NOY820BxzHyjMENw6UViR9UbDy7nZ1r1/U68MPRZE5GOB/2Zaxhjv56WmL7XzxlrWMd9E1EWQsHXUBPyymQtcb+QvfBSx/uJxt1MgGrhln/ICv3HFgn2XtIJkYstAzAKf5BvNRn2oKeKoQokTpscMbYBECKX4XUf2Xj2C8wVBW100mNjZRQPwEmNWDT/V68QocVEKStuR2JkfC7r5RCZPqKfZsypSI8EdSEdBKL9gMWIo4HwH5XXg="
+   "ct": "OQL++6vmI3q5mURx6RNo5e6HJKDkaGjv40jKNtuzzTLnTDoKV73NgEfvBZ5WU897dK90elWacLl8mbqmPivqdgt5jR5h/DmMh67f00TwTafSJhYY6BNUgNxhpyyU7VsXNYC7B7A4FEumozyFKo6o3AbtGNGh7ckkEGeqPV1Xkj3ti/bmyTVcbetVKebm5Ke08e5bR4EelU8YlBoZrEGZR4qGWJWvPLheCgFAC0iIYaNbB6NyrJzQ0SR3S2yGGSyvwbA+tullfIyGsSAVK8qWGQkZEuW1hm5d2kytVCS7KCDT31hwhwvok8Bvhm6jiM4s5jDnBYjfc7NRfPSuj4O7kR6GvKfzrX/eBNu6sdzTTPDfuUxpGn8fJaoiEy7VN6LDYKoY5/AnRWD9Ua2J8CdVXINF9fUsUzdnfzoMnqAnp/ou5eLqRFNqTmC9iq/MP7fmv9HvCBKb1lntYqxup4Ys97W31WoLm0tgTyr1crxxRdqBQa9e9qwXYxTybLJ3+mEBTRHUF3utYlMiLerX3EF8rtsxROOQDPpuIPDKAKd9lsWh2fm1AOdA9uTs/sCPbr9ijbcwelhBzpw7+p7GvVWFTQFl5xrxTa+6IKT0ZEVGtZ/mSd+z5UG2nT1DnTHRju+foFR3g7EkgZDb1f/n6fs3M/p898unB+2Q5OLGf6Xu65nkryLwLufAde3MaCwUeSpZiGCruAugqx9iwGkQOWcYW1/0td3TGU84wsDcikHo7IMvhl5nUH9tEg+hvjKPrJ5Yl4LvQHXSHQ4o2/FZH5nMRcWoVr6iCRVv8GJMVXwjLsULy01ttaqi4oMZPga3MbDyjbayJtPp2uXwVLX6ocfq5GLxwTidfctjryfAV+BdOGyLbw8BUtdvfmjq/ACtqyQMXK24ITlqAm/P5++xxL4fgPbSpX3OJzBSe9K5A73eeZSDBHbmSjrUHTW6xTfG3+7c3IWHN9hjW6N8BpKbT12N2C1priso4cey+/nEKJFi7WBh4+gC587+7HpB7dPTAzkZvUNa3/sf0VnzlSUnnxIZYZ7Oi99oYuQ4bjELCKxYPasY3EMYRFO5j8LUhoCuN0yuh3bY6OpiyHzdPxilDMITCQSobmrTXjpPofF7ppwyBPPp4F5XjXN37xf2xd6GPPilxne6VAJ+4v2XdMof273UJS+yE/JbMrsOCNGgU9KVbZiJ8RHKwHCPD+rJA3lHYtaCTWDFsfqyjcL+//Yt6XKvuH/KHXCshn2RyjSAhbtln/a/ZE4HKJsV1y/M3yc3BqKt4nHDKiNbFzPTO5aMYuoP0liP9MeqcSfLq9hadPy+byDwXH961MXuTsYYPos6LCPIMwV9zblvU1wGCeAEth3X7B8tAFGeK+NOY820BxzHyjMENw6UViR9UbDy7nZ1r1/U68MPRZE5GOB/2Zaxhjv56WmL7XzxlrWMd9E1EWQsHXUBPyymQtcb+QvfBSx/uJxt1MgGrhln/ICv3HFgn2XtIJkYstAzAKf5BvNRn2oKeKoQokTpscMbYBECKX4XUf2Xj2C8wVBW100mNjZRQPwEmNWDT/V68QocVEKStuR2JkfC7r5RCZPqKfZsypSI8EdSEdBKL9gMWIo4HwH5XXg=",
+   "pruefung": {
+    "status": "ok",
+    "fehl": 0,
+    "datum": "2026-12-11"
+   }
   },
   {
    "h": "b8122386f9f20eff9ead45c637fe7515888ded7ccaacfb7dbea5bec25956e5bd",
@@ -357,11 +364,16 @@
    "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004134769-S",
    "wk": "oPCDILxSWFn7tHDWpip1lfa1kAXR8uesPhX8r9PUWRCc/OyWAzVu3WSmSg0PfLwKeYCOWmbSkAEeKPi0J2xvAspJvW3rtGbQOuwCCWCcdhdUs0MBUZUlaM1Tsv1Nk8BGr4TWMlI5hUqk/k7FfsfXek2+h5mTDp0Z7H4SQbu1qCNhm4Y2KzjuDt/M940oOlMinFOy/zFyOy2lcgId0k1worGo5rsABmegu3N6dpEy1bliEPfT+xyTbKZbegmE+mPdszJu5EllchOjwwwB/gAtx/pUiqja8OAW9VofrZB77QuC3bnlZ+uPNixCYsdIYZo1SYYa9Zq+GkB2TlnK1rrzJQ==",
    "iv": "wCdbAYNW+GQGi5SJ",
-   "ct": "iT1QLC6mxx/v0z+wsDyhhhjbYS+EW/lyeSBKReQzTnMSlgT/gy/r8L1uVGrdk8EoFSPjYTY06ytSQD4nr6vntF2CL2NXsjJx79bisNvaxSUZj0lU4Oh0hwnoyxALCpouhzLkwkckcrl97Hpxi3wzFg5+7xoFmLkHdFE3noNKw1E/g+Wf36Km9oQoVPxraZoy1NSxzyn+z6HV1bwSVePy6a6xT8+747yGp9PLvqH6Wj0/BftNtKPmkr2IKf6JuGUi9BgMGI9hvXxmJTrofgSzCz3TEGHhnYJIDGUHShyOTKIRGaaDXSCN0QH0+MvbMrzHmOeA7FvG5S/hveLtfBEIPj7TGAEvEuPK/oXjsmpQ0wJ2zQfT0n2m/R6mDZbH05ABcjVN7roLR9qxoAzIDGx1eBiBBogcyJxutnBVIlGqwEeGekFyn5r4xNy+aq3rZd/5A7twX2tRZaPJALUXhERQCP+V5jTVUOj7SzuvGdhxvuLQ/cpV9YDIScS2SDEMwt+ZXMKYffVwIXj/RZ30Ht2FIcR/p1nDyQibNGskB/mLNkipxFKQmJixi6SAmozjjRK7DXj4JNsWh3knCgwq25N/DqSPUiPe/bjqeX/zDcjWrkSyQOOBwdRJRfFMaeduC8nKTsq3jL20Hq4FA5654gVO2XfEjpzWRFQu/ihRwJl/45i4JvX9iBrVlRxnmxwoQIFc0I/CvrAt95mTLYpy/badsi71bchUeU7KTMxrz8ItgPPCqOCVEaM/6MHJF2SYC/YuXz/DHA+vh1m0g5NokOy8bd8ee0lvSeomPqV2rLmSfvW2LTeLpQtSxiVmjkbwLBZK1eCEVBv2Fmj6pZptDTVfJWbWpAMNAETuDrttmYFAhJ3nu53r6s1GRrpahwt/I8INL5eV3hQ/qvFFPpaXMcHQYmvzq47rVYdeFegGgkuSDeopTlFGs9zoF5V8g6RCw1zo85t/kAPjjAji0gXQo5s/+7EzviijDubx043GRHt3b3E37dx0b2UaFLKCBO8wzVFeHQt00Oazbo6xsw9vLiHjWA2fySCKuAmbmO82TvdDgj6qOU0SQETJ4zBbTj3UTqOOSusmKj2ej8RLboPu29pBkqh08VDuK4Mm3aEx9Xhy0lRoyvH5Z4uQ2YjbPMUma4J5wDJtNUu/ipoCd32kGmsh6nnZnoubRkFLunAGCHmCoEIOpgujVOBJQquMaw+fgnOGoYQunCIAHuARPcfVXGxBXlrIVkGmqdBWo5EC1XUN+zmyzcRdNuYejWMpN3R8alftRz4+bLfQDUJS5aB0xzepw/u8E9XkL5hAxSu0nFoalnpYVyIatULJavP2rVtMjKUHPiWAibG8oJ6HoZ9bcdinQvPYHRU39riXQrNIf4czEnn3zFUgei4Qis8dfnU1HYV+OjUAfm2+nK1mfMCF0mGqRu8yumYuH2Uc1R6ehbo05U0dRxm2PRsNvAY65Fq42PVKOdqnUG2EwENpCRrizboN5wFxQ9UFI3Mz2kVM0Xy8diV2TYvdHSklXRTTmvnHRJn/U3d4SQ1n274="
+   "ct": "iT1QLC6mxx/v0z+wsDyhhhjbYS+EW/lyeSBKReQzTnMSlgT/gy/r8L1uVGrdk8EoFSPjYTY06ytSQD4nr6vntF2CL2NXsjJx79bisNvaxSUZj0lU4Oh0hwnoyxALCpouhzLkwkckcrl97Hpxi3wzFg5+7xoFmLkHdFE3noNKw1E/g+Wf36Km9oQoVPxraZoy1NSxzyn+z6HV1bwSVePy6a6xT8+747yGp9PLvqH6Wj0/BftNtKPmkr2IKf6JuGUi9BgMGI9hvXxmJTrofgSzCz3TEGHhnYJIDGUHShyOTKIRGaaDXSCN0QH0+MvbMrzHmOeA7FvG5S/hveLtfBEIPj7TGAEvEuPK/oXjsmpQ0wJ2zQfT0n2m/R6mDZbH05ABcjVN7roLR9qxoAzIDGx1eBiBBogcyJxutnBVIlGqwEeGekFyn5r4xNy+aq3rZd/5A7twX2tRZaPJALUXhERQCP+V5jTVUOj7SzuvGdhxvuLQ/cpV9YDIScS2SDEMwt+ZXMKYffVwIXj/RZ30Ht2FIcR/p1nDyQibNGskB/mLNkipxFKQmJixi6SAmozjjRK7DXj4JNsWh3knCgwq25N/DqSPUiPe/bjqeX/zDcjWrkSyQOOBwdRJRfFMaeduC8nKTsq3jL20Hq4FA5654gVO2XfEjpzWRFQu/ihRwJl/45i4JvX9iBrVlRxnmxwoQIFc0I/CvrAt95mTLYpy/badsi71bchUeU7KTMxrz8ItgPPCqOCVEaM/6MHJF2SYC/YuXz/DHA+vh1m0g5NokOy8bd8ee0lvSeomPqV2rLmSfvW2LTeLpQtSxiVmjkbwLBZK1eCEVBv2Fmj6pZptDTVfJWbWpAMNAETuDrttmYFAhJ3nu53r6s1GRrpahwt/I8INL5eV3hQ/qvFFPpaXMcHQYmvzq47rVYdeFegGgkuSDeopTlFGs9zoF5V8g6RCw1zo85t/kAPjjAji0gXQo5s/+7EzviijDubx043GRHt3b3E37dx0b2UaFLKCBO8wzVFeHQt00Oazbo6xsw9vLiHjWA2fySCKuAmbmO82TvdDgj6qOU0SQETJ4zBbTj3UTqOOSusmKj2ej8RLboPu29pBkqh08VDuK4Mm3aEx9Xhy0lRoyvH5Z4uQ2YjbPMUma4J5wDJtNUu/ipoCd32kGmsh6nnZnoubRkFLunAGCHmCoEIOpgujVOBJQquMaw+fgnOGoYQunCIAHuARPcfVXGxBXlrIVkGmqdBWo5EC1XUN+zmyzcRdNuYejWMpN3R8alftRz4+bLfQDUJS5aB0xzepw/u8E9XkL5hAxSu0nFoalnpYVyIatULJavP2rVtMjKUHPiWAibG8oJ6HoZ9bcdinQvPYHRU39riXQrNIf4czEnn3zFUgei4Qis8dfnU1HYV+OjUAfm2+nK1mfMCF0mGqRu8yumYuH2Uc1R6ehbo05U0dRxm2PRsNvAY65Fq42PVKOdqnUG2EwENpCRrizboN5wFxQ9UFI3Mz2kVM0Xy8diV2TYvdHSklXRTTmvnHRJn/U3d4SQ1n274=",
+   "pruefung": {
+    "status": "ok",
+    "fehl": 0,
+    "datum": "2026-12-11"
+   }
   }
  ],
  "letzteSuche": "2026-12-11T06:34:34.359Z",
- "geprueft": "2026-12-10T19:42:59.587Z",
+ "geprueft": "2026-12-11T20:53:41.961Z",
  "profil": {
   "wk": "Lpg5ys/f2P6/nUFt/jFrV57V+5FsvkWDk95QF3p9ZFGh4yuDIC7JvAEmMTUDnDpVCRshgTEERA+0Thjmu+/ECLQ0gjZS4hU+5+AEIf2yi4cMiCAmXeFaDfYleFyCwv66Mn2f71Js7HWBk7YlL8O5rVudisd02IeU74MjYgUIhvvzk5CfdHGkmKncbZRj+xM3/1YXUPuT3cexhnhnFe0zh+AylX9U9TxldW5p0SdwNFuDXVvDiqLWxU4wKVSb2+qpR27XNK/+Cf6OHQzGZiaLwgZarBsCyAoPmZzban2F+mSHku8EkPD2Ztn+7h43y3qqWAQbv7z0O9/JInDkNp/sjg==",
   "iv": "bpJ1p5ZRfaum094Y",
