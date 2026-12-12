@@ -1,8 +1,8 @@
 {
- "aktualisiert": "2026-12-11T20:53:24.329Z",
+ "aktualisiert": "2026-12-12T19:40:45.947Z",
  "tage": 30,
- "roh": 2928,
- "anzahl": 33,
+ "roh": 2924,
+ "anzahl": 30,
  "fehler": 0,
  "stellen": [
   {
@@ -240,21 +240,6 @@
    "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2339906-S",
    "bekannt": true,
    "abfrage": "Werkstudent Qualitätsmanagement / bundesweit",
-   "kategorie": "remote"
-  },
-  {
-   "refnr": "19410-2286890-S",
-   "titel": "Werkstudent (m/w/d) Informationssicherheit",
-   "beruf": "Berufsspezialist/in - Informationssicherheit",
-   "arbeitgeber": "secunet Security Networks AG",
-   "ort": "45138 Essen, Ruhr",
-   "region": "NORDRHEIN_WESTFALEN",
-   "veroeffentlicht": "2026-11-30",
-   "art": "ARBEIT",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19410-2286890-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent Datenschutz / bundesweit",
    "kategorie": "remote"
   },
   {
@@ -575,41 +560,6 @@
    "vertragsdauer": "UNBEFRISTET",
    "externeUrl": "www.finest-jobs.com",
    "remoteMoeglich": true
-  },
-  {
-   "refnr": "10001-1003996227-S",
-   "titel": "Werkstudent (m/w/d) Cybersecurity & Informationssicherheit",
-   "beruf": "Informatiker/in",
-   "arbeitgeber": "BMZ Battery Solutions Germany GmbH",
-   "ort": "63791 Karlstein am Main",
-   "region": "BAYERN",
-   "veroeffentlicht": "2026-11-11",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003996227-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent / Frankfurt am Main",
-   "kategorie": "region"
-  },
-  {
-   "refnr": "15548-1652713-1-S",
-   "titel": "EY-Parthenon Praktikant Strategy - Life Science (w/m/d)",
-   "beruf": "Molekularmediziner/in",
-   "arbeitgeber": "EY Strategy & Transactions GmbH",
-   "ort": "65760 Eschborn, Taunus",
-   "region": "HESSEN",
-   "veroeffentlicht": "2026-11-11",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": true,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15548-1652713-1-S",
-   "bekannt": false,
-   "abfrage": "Praktikant / Frankfurt am Main",
-   "kategorie": "region",
-   "beschreibung": "Requisition ID: 1759302 Are you ready to shape your future with confidence? Du willst mehr als reine Strategieberatung? Du willst tiefer einsteigen als im klassischen M&A? Dann komm dorthin, wo beides zusammenläuft: Bei EY-Parthenon begleitest du CEOs, Vorstände und Private-Equity-Gesellschaften bei transaktionsbasierten Transformationen vom ersten strategischen Gedanken bis zur erfolgreichen Umsetzung. Hier arbeitest du an wegweisenden Projekten in vielfältigen Branchen: von der Neuausrichtung und Optimierung von Strategien bis hin zu transformativen Deals und Restrukturierungen. Mit datenbasierten Insights und dem gezielten Einsatz von KI-Technologien eröffnest du neue Märkte, treibst Wachstum voran und entwickelst Unternehmens- und Kapitalstrategien, die den entscheidenden Unterschied machen. Deine Aufgaben Als Teil unseres Strategy-Teams in Berlin, Hamburg, Stuttgart, Frankfurt am Main, Düsseldorf oder München entwickelst du Strategien, die Unternehmen nicht nur heute weiterbringen, sondern nachhaltig Wert schaffen. Du durchleuchtest Märkte und verstehst Wettbewerb und Kund:innen bis ins Detail. Ob klassische Beratungsprojekte, große M&A-Deals oder strategische Private-Equity-Vorhaben – du bist dort, wo Unternehmen weitreichende Entscheidungen treffen. Dabei übernimmst du vielfältige Aufgaben: - Du tauchst für 12–20 Wochen in die Welt der Strategieberatung ein und lernst von unseren Life Science Teams. - Du bist als „Berater:in auf Zeit“ ein vollwertiges Mitglied eines unserer Projektteams. - Du übernimmst eigenständige Aufgaben und trägst die Verantwortung für deren Umsetzung. Dein Skillset - Du erzielst Top-Leistungen in deinem Studienfach mit Schwerpunkt Life Sciences, Healthcare, Wirtschaftswissenschaften, Ingenieurwissenschaften oder einem vergleichbaren Fachgebiet (bevorzugt von einer Universität). Ein PhD oder eine weiterführende akademische Qualifikation unterstreicht dein akademisches Profil, ist aber keine Voraussetzung. - Du hast strategische Projekt- und Forschungserfahrung während deines Studiums gesammelt und idealerweise bereits erste Berührungspunkte mit wirtschaftswissenschaftlichen Themen. - Du hinterfragst Fakten kritisch und bringst eine ausgeprägte Kommunikationsstärke sowie sehr gute Englischkenntnisse (mindestens C1-Niveau) mit. Dein Mindset - Agil: Du bist der Meinung, dass eine flexible Denkweise genauso wichtig für den Erfolg ist wie Wissen und Fähigkeiten. - Neugierig: Du bist ambitioniert und engagiert. Wir suchen Menschen, die in Chancen und nicht in Herausforderungen denken und durch gezielte Fragen bessere Lösungen finden. - Teamorientiert : Du schätzt vielfältige Perspektiven und arbeitest gerne im Team. Wir suchen Menschen, die gemeinsam mit uns etwas erreichen und ein vertrauensvolles Arbeitsumfeld schaffen wollen. Deine Benefits Bei EY-Parthenon arbeitest du in leistungsstarken, interdisziplinären Teams mit innovativen Technologien. In einem flexiblen und inklusiven Arbeitsumfeld unterstützen wir dich in dei",
-   "arbeitszeit": "Vollzeit",
-   "homeoffice": false,
-   "vertragsdauer": "KEINE_ANGABE",
-   "externeUrl": "www.de.ey.com"
   }
  ]
 }
