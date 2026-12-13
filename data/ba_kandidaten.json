@@ -1,8 +1,8 @@
 {
- "aktualisiert": "2026-12-12T19:40:45.947Z",
+ "aktualisiert": "2026-12-13T19:05:46.886Z",
  "tage": 30,
- "roh": 2924,
- "anzahl": 30,
+ "roh": 2916,
+ "anzahl": 29,
  "fehler": 0,
  "stellen": [
   {
@@ -539,27 +539,6 @@
    "vertragsdauer": "BEFRISTET",
    "externeUrl": "http://www.arbeitsagentur.de",
    "remoteMoeglich": false
-  },
-  {
-   "refnr": "12811-2377071-S",
-   "titel": "Werkstudent (m/w/d) Datenschutz und Informationssicherheit, Konzernzentrale",
-   "beruf": "Berufsspezialist/in - Informationssicherheit",
-   "arbeitgeber": "Telis Verwaltung GmbH",
-   "ort": "93051 Regensburg",
-   "region": "BAYERN",
-   "veroeffentlicht": "2026-11-12",
-   "art": "ARBEIT",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2377071-S",
-   "bekannt": false,
-   "abfrage": "Werkstudent Datenschutz / bundesweit",
-   "kategorie": "remote",
-   "beschreibung": "Das sind wir Rückenfreihalter, Ansprechpartner:innen und Expert:innen auf ihrem Gebiet - das sind die Mitarbeiter:innen in der Verwaltung der TELIS Unternehmensgruppe. Als starker Partner unseres Außendienstes sorgen sie täglich dafür, dass Berater:innen ihre Mandant:innen bestmöglich in Versicherungs- und Finanzfragen begleiten können. Ob in der Sachbearbeitung, in Fachabteilungen oder weiteren Unternehmensbereichen - mit Fachwissen, Engagement und Teamgeist gestalten unsere Innendienstmitarbeiter:innen den Erfolg der TELIS Unternehmensgruppe aktiv mit. Freuen Sie sich auf abwechslungsreiche Aufgaben, kurze Entscheidungswege, vielfältige Entwicklungsmöglichkeiten und ein starkes Miteinander. Hier können Sie Verantwortung übernehmen, Ihre Stärken einbringen und gemeinsam mit uns wachsen. Das erwartet Dich bei uns Du bearbeitest die Anfragen unserer Vertragspartner aus der Geltendmachung datenschutzrechtlicher Betroffenerechte. Du wirkst mit bei der Erstellung und Weiterentwicklung des Verzeichnisses von Vearbeitungstätigkeiten, Datenschutzdokumentationen, Datenschutzerklärungen und Einwilligungstexten. Du wirkst mit bei der Umsetzung von ISO-27001-Anforderungen im Bereich Informationssicherheit. Du beteiligst dich an der Umsetzung regulatorischer Anforderungen aus AI-Act und DORA. Das bringst Du mit Du bist eingeschriebener Student (m/w/d) und möchtest uns gerne zwischen 15-20 Stunden pro Woche unterstützen. Du konntest bereits erste Praxiserfahrung im Datenschutz sammeln. Du hast Freude an der Arbeit im Team und zeichnest Dich durch eine strukturierte und sorgfältige Arbeitsweise aus. Du bist zuverlässig und belastbar, dabei ist Dir ein exaktes, aber dennoch rasches Arbeiten wichtig! Arbeiten bei TELIS bedeutet Eine offene und von gegenseitigem Vertrauen geprägte Atmosphäre - in der das ,,Wir\" zählt Flexible Arbeitseinteilung Spannende Projekte in einem innovativen Umfeld mit modernen Technologien & Tools Flache Hierarchien Moderne Arbeitsumgebung mit Wohlfühlatmosphäre Homeoffice-Kultur Regelmäßige Mitarbeiterbefragungen Tolle Mitarbeiterevents & individuelle Teamausflüge Ihr Kontakt zu uns Wenn Du am Erfolg des fairsten Finanzberatungsunternehmens in Deutschland aktiv mitarbeiten willst, bewerbe Dich online bei uns. Wir freuen uns auf Dich! Hast Du noch weitere Fragen? Kontaktiere uns gerne persönlich! Ina Dorsch Bereichsleitung Personalmanagement Tel.: +49 (0) 941 6022-0 Email: personal@telis-finanz.de",
-   "arbeitszeit": "",
-   "homeoffice": false,
-   "vertragsdauer": "UNBEFRISTET",
-   "externeUrl": "www.finest-jobs.com",
-   "remoteMoeglich": true
   }
  ]
 }
