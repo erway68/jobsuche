@@ -19,7 +19,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14",
+    "datum": "2026-12-16",
     "hinweis": "Seite blockiert automatische Prüfung"
    }
   },
@@ -33,7 +33,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14",
+    "datum": "2026-12-16",
     "hinweis": "Seite blockiert automatische Prüfung"
    }
   },
@@ -46,8 +46,8 @@
    "ct": "FFej7FTO9Y6M225SiydCSi+xMHqkvpGydxh6gnH4huHH06IdEdXABlCZoS5Pe6tcQfHE9IKd62k+ctib3J5JhxsvHOMgCarWhuvOxjEbV5d/V3LPs58aLmuPxENjLBIRnXbnjvhOqbB3/qxHlKcqAtkpNmPcgpb7WYfPU5ZTrxo6mIKkXBQbHRf8acaFPMxzDTSdjKy//DYdjTtJjjjbWYQufQrqmMtMN0zW/bgSaQL4wvKFanhlKLQEoboDh2KLW8prK5BWsD39n5oy+x1Fvpe+h7cNxWiBfH2yT3Hg6vx39dx2bjWfR7aEhTVYLtJ8oPbrYyMEkBhQtCk4allcJr6f8irRoLG2yD8eJy8XLgCUvOyw6gx2bdLODY8GsKaQE5m/8DXqJQPsRqgeZaDVt8dKdGaxsT635GvzqyWxW+Oct1Txw/UyzJ6PfFXbth4DJSyLlKlkWWuIxQHDJvHETWB7gVqXvU/mSEmwBRelgF1uslxSAe6XETJuDRINR58hOtugX/EfkwpwBhnMYJSMbJVM0gUmCfKj+3zZOPIacT9miOeOmjj90uNdMA19TbFKDXRp+2G+UZVM1I4R9hMLbrBMM1WQna+uQYvzoA7a2KBWSj/HjD1Ek/lcUgEFkQO8I0UOkoRuUlsFd2EccgfvTtwOEBLceLOjQGfddltmui3mrmQHSaSTUqVl0xtxQSjHWgjJlhxN2S+oPbfbHTwSlUxFF9JfgHLuy71VgtJ0LtUGo1lOmOA/fdRDV91BrZByIbKfDkMN6b8JjKx9JRRQjrxHT5Km8L7J72fCC28mkm44JLqB+gxrnx8gs9aXk4QzW6anZh4Eso2NsPQBauxu86Svl2RM7PqKWvGVAYNgTGWhqGdSIb+sRXHLd/OhCMvBjuGX4mg5JaV6ZRlIWEy2owKOKY8giezEvqJlLq3v7axfLCpxAAF2MBGSSDNCTxfMoPGFukiA5YDGnolUcnERYncydUIPXKEiAXvrQj5qD3inzVNgEAOYYN8p7iVpkGdsIm3HXbYdnInKHmiFIUGAe3qLP6VU7EfIE1VGBp97ahFKn8LvFnqTb7e5ULvhye+DCHqSGsJF4E7g6jXXSajnzvsiEVH4IqwLvxJExp8hpdM3oPnG9+cbyWzXvYVX5r5tmKfk8ikDr9rp4SG0gOFRJUtm8MArdzpaNLIE/zWWScqWbiFizkLs3UqypMmY9J4KVz7DzeLKATVAEk52WLhrQLDpIaHS8wZ+SnVL+WG9/Gq2Xb0LST6DZZY/gyhrW7qfBlOUNFEsRdc6vwtiRZSLy46O6w18n57+hCUmdaChWqROd3KxWcXol5O9bjtmF2SeeH+/D+UVPXnft6agoWEucNggKF8K2IzVwY9Bjn5ihZUk4q0W68jY3PfvuYT+IuWyhBE3t54y3uG3fasA/ND5+hwRCHcbOiBYTmLUD6zxOQzDGhaoH+CGmC9952SW0UrkDeDr04E5Vjgl2Fdva4NR4kundR4ET1XNyHrMnJ+cbDfXLpAToIZUu2cadcVAbJXb/5bdfJYSU1AQlKXBYr47yKKwCKzgwmC0IPNuKNw0S3r8YtsJXmgbW5glm/5bN992Msa9naJUgw7lLA==",
    "pruefung": {
     "status": "ok",
-    "fehl": 0,
-    "datum": "2026-12-14"
+    "fehl": 1,
+    "datum": "2026-12-16"
    }
   },
   {
@@ -60,7 +60,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -73,7 +73,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -86,7 +86,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -99,7 +99,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -140,7 +140,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -181,7 +181,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -194,7 +194,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -221,7 +221,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -234,7 +234,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -289,7 +289,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -316,7 +316,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -329,7 +329,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -356,7 +356,7 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   },
   {
@@ -369,12 +369,12 @@
    "pruefung": {
     "status": "ok",
     "fehl": 0,
-    "datum": "2026-12-14"
+    "datum": "2026-12-16"
    }
   }
  ],
  "letzteSuche": "2026-12-14T06:34:38.962Z",
- "geprueft": "2026-12-14T20:53:49.252Z",
+ "geprueft": "2026-12-16T00:23:27.718Z",
  "profil": {
   "wk": "Lpg5ys/f2P6/nUFt/jFrV57V+5FsvkWDk95QF3p9ZFGh4yuDIC7JvAEmMTUDnDpVCRshgTEERA+0Thjmu+/ECLQ0gjZS4hU+5+AEIf2yi4cMiCAmXeFaDfYleFyCwv66Mn2f71Js7HWBk7YlL8O5rVudisd02IeU74MjYgUIhvvzk5CfdHGkmKncbZRj+xM3/1YXUPuT3cexhnhnFe0zh+AylX9U9TxldW5p0SdwNFuDXVvDiqLWxU4wKVSb2+qpR27XNK/+Cf6OHQzGZiaLwgZarBsCyAoPmZzban2F+mSHku8EkPD2Ztn+7h43y3qqWAQbv7z0O9/JInDkNp/sjg==",
   "iv": "bpJ1p5ZRfaum094Y",
