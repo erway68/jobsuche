@@ -1,10 +1,31 @@
 {
- "aktualisiert": "2026-12-16T00:23:10.388Z",
+ "aktualisiert": "2026-12-16T15:25:26.464Z",
  "tage": 30,
- "roh": 2928,
- "anzahl": 28,
+ "roh": 2931,
+ "anzahl": 29,
  "fehler": 0,
  "stellen": [
+  {
+   "refnr": "20601-10922172v1-S",
+   "titel": "Werkstudent Datenschutz (m/w/d)",
+   "beruf": "Datenschutzbeauftragte/r",
+   "arbeitgeber": "ERGO Group AG",
+   "ort": "40477 Düsseldorf",
+   "region": "NORDRHEIN_WESTFALEN",
+   "veroeffentlicht": "2026-12-16",
+   "art": "ARBEIT",
+   "vollzeit": false,
+   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10922172v1-S",
+   "bekannt": false,
+   "abfrage": "Werkstudent Datenschutz / bundesweit",
+   "kategorie": "remote",
+   "beschreibung": "**Rolle und Aufgaben** - Unterstützung des Teams und Beratung verschiedener Fachbereiche zu Datenschutzthemen - Mitwirkung bei der Einführung von Tools oder Vorlagen zur Beschreibung von Datenverarbeitungen - Sichtung von Email-Anfragen im Gruppenpostfach und Erstprüfung - Prüfung und Aktualisierung von Vereinbarungen zur Auftragsverarbeitung - Betreuung zentraler Archive von Datenschutzdokumenten sowie Beobachtung und Recherche zu aktuellen datenschutzrechtlichen Fragestellungen **Profil und Qualifikationen** - Studium in Rechtswissenschaften - Interesse am Datenschutz und idealerweise bereits erste Kenntnisse im Datenschutzrecht - Ausgeprägtes analytisches Denkvermögen sowie eine selbstständige und sorgfältige Arbeitsweise - Gute Kenntnisse in gängigen Windows Office Anwendungen sowie Fähigkeit, auf kreative Art und Weise, komplexe und herausfordernde Zusammenhänge zu erkennen - Teamfähigkeit und Flexibilität im Hinblick auf zeitlichen Einsatz und zugewiesene Aufgaben **Angebot und Rahmenbedingungen** für 20 Std. die Woche und befristet für 3 Monate **Eine spannende Aufgabe, in der Sie Ihr Expertenwissen einbringen können** Wachsen Sie mit uns gemeinsam! Wir bieten Raum, um füreinander und miteinander die Zukunft von ERGO zu gestalten. Da Sie zur erfolgreichen Entwicklung von ERGO beitragen, können Sie von uns als Arbeitgeber einiges erwarten, zum Beispiel flexible Arbeitszeiten, Möglichkeiten zur Entwicklung, eine faire Vergütung und sogar gratis Heißgetränke und Wasser. Mobiles Arbeiten ist bis zu 50 Prozent der monatlichen Arbeitszeit möglich und bietet Ihnen ein hohes Maß an Flexibilität. Wir bieten Ihnen die Unterstützung, die Sie benötigen, um Ihr volles Potential zu entfalten sowie Ihre Arbeit und Ihr Privatleben passend vereinbaren zu können. Wir kümmern uns um Sie! **Über uns** ERGO ist eine der führenden internationalen Versicherungsgruppen und in über 20 Ländern weltweit aktiv. Bei uns erwarten Sie ein modernes Arbeitsumfeld, vielfältige Entwicklungschancen und verantwortungsvolle Aufgaben, an denen Sie persönlich und fachlich wachsen können. Gestalten Sie mit uns die Zukunft der Versicherung neu – mit einem gemeinsamen Ziel: Menschen zu helfen, ihr Leben mutiger und besser zu gestalten. **Gemeinsam wachsen** Bei ERGO erleben Sie gelebte Vielfalt und haben die Chance, mit Menschen aus verschiedenen Ländern und Fachbereichen zusammenzuarbeiten. Ihren Entwicklungsweg gestalten Sie selbst – mit Seminaren, Programmen, Netzwerkformaten, Sprachkursen, E‑Learnings und Lernen im Job. Unsere starken nationalen und internationalen Strukturen eröffnen Ihnen dafür vielfältige und flexible Karrierewege. **Bewerbungsfrist** Keine. So lange diese Stellenanzeige online ist, freuen wir uns auf Ihre Bewerbung. Menschen mit Behinderung werden bei gleicher Eignung bevorzugt eingestellt. Wir freuen uns auf Ihre Bewerbung!",
+   "arbeitszeit": "Teilzeit vormittags",
+   "homeoffice": null,
+   "vertragsdauer": "KEINE_ANGABE",
+   "externeUrl": "ergo.com",
+   "remoteMoeglich": true
+  },
   {
    "refnr": "10001-1004162610-S",
    "titel": "Werkstudent Qualitätsvorausplanung (m/w/d)",
@@ -227,14 +248,9 @@
    "art": "PRAKTIKUM_TRAINEE",
    "vollzeit": true,
    "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-a689a954_JB5305792-S",
-   "bekannt": false,
+   "bekannt": true,
    "abfrage": "Praktikant / Frankfurt am Main",
-   "kategorie": "region",
-   "beschreibung": "Diese Aufgaben erwarten DichSchon bald unterstützt Du uns in der Entwicklung neuer Produkte von der Idee bis zur Markteinführung im Bereich Consumer Health Care! Während Deiner Praktikumszeit ergeben sich dabei Einblicke in die R&D-Abteilung unseres Unternehmens. Du hast die Möglichkeit, einen der unten genannten R&D-Bereiche näher kennen zu lernen und dort ein vielfältiges, abwechslungsreiches und interessantes Aufgabengebiet zu übernehmen. Du widmest dich konkret pharmazeutisch-ernährungswissenschaftlichen bzw. dermakosmetischen, technischen oder qualitätsrelevanten Aspekten rund um die Planung und Entwicklung neuer Produkte. Gerne kannst Du in Deiner Bewerbung Deinen präferierten R&D-Bereich angeben. Scientific & Regulatory Affairs: Hier ist insbesondere Deine Recherchearbeit, Aufbereitung wissenschaftlicher Fragestellungen und Stellungnahmen sowie deine Kreativität gefragt. Daneben verfolgst Du die aktuellen rechtlichen Regularien, wie z.B. auf nationaler und internationaler Ebene in den Bereichen Lebensmittel, Medizinprodukte, Arzneimittel und Kosmetika.Galenik: In diesem Bereich arbeitest Du an der Formulierungsentwicklung eines Produktes mit, bekommst Einblicke in die Rohstoff- und Rezeptur-Dokumentation, in die praktische Laborarbeit sowie begleitenden Testdurchführungen, wie Stabilitätstestungen und relevante galenische Prüfungen. Das bringst Du bereits mit • Du hast das 2. Staatsexamen der Pharmazie absolviert oder Dein Bachelor-oder Masterstudium im Bereich Naturwissenschaften bzw. Life Sciences (z.B Ökotrophologie Ernährungswissenschaften, Lebensmittelchemie, Lebensmitteltechnologie, angewandten Pharmazie, Kosmetikwissenschaften) steht kurz vor dem Abschluss • Du arbeitest routiniert mit den gängigen MS Office-Programmen • Selbstständiges Arbeiten ist für Dich selbstverständlich • Du bist zuverlässig, kommunikativ und ein Teamplayer • Du verfügst über gute Englischkenntnisse in Wort und Schrift • Du bist für 6 Monate in Vollzeit verfügbar Das bieten wir Dir • Wir sorgen dafür, dass du während deines Praktikums von unseren erfahrenen Kolleg*innen bestens betreut wirst • Flexible Arbeitszeiten und Homeoffice Regelung • Eine attraktive Vergütung von 2.268€ pro Monat • Zuschuss zum Mittagessen in unserer Mitarbeiterkantine • Ein vergünstigtes Deutschlandticket • Ein internes Studierenden-Netzwerk • Ein offenes und internationales Arbeitsumfeld in einem globalen Familienunternehmen Über unsLet's Care for Life! Merz Lifecare ist ein zukunftsorientiertes Familienunternehmen mit starker Innovationskraft und bekannten Marken wie tetesept ®, Merz Spezial ®, SOS ®, Zirkulin ® und Brooklyn Soap Company ®. Unsere Produkte stehen für Qualität, Wirksamkeit und Vertrauen – und begleiten Menschen täglich dabei, ihre Gesundheit und ihr Wohlbefinden aktiv zu gestalten. Sie sind in Supermärkten, Drogeriemärkten sowie im Onlinehandel erhältlich und erfreuen sich im gesamten deutschsprachigen Raum grosser Beliebtheit.Mit einer eigenen Forschungs- und Entwi",
-   "arbeitszeit": "Vollzeit",
-   "homeoffice": false,
-   "vertragsdauer": "KEINE_ANGABE",
-   "externeUrl": "www.jobexport.de"
+   "kategorie": "region"
   },
   {
    "refnr": "12465-1637378-2-S",
