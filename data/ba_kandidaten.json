@@ -1,8 +1,8 @@
 {
- "aktualisiert": "2026-12-17T10:59:08.023Z",
+ "aktualisiert": "2026-12-18T10:34:23.592Z",
  "tage": 30,
- "roh": 2932,
- "anzahl": 30,
+ "roh": 2950,
+ "anzahl": 28,
  "fehler": 0,
  "stellen": [
   {
@@ -243,21 +243,6 @@
    "kategorie": "bundesweit"
   },
   {
-   "refnr": "13635-1fa2e971_JB5302381-S",
-   "titel": "Werkstudent*in (all gender) IT Security / Informationssicherheit",
-   "beruf": "Informatiker/in",
-   "arbeitgeber": "usd AG",
-   "ort": "63263 Neu-Isenburg",
-   "region": "HESSEN",
-   "veroeffentlicht": "2026-12-07",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1fa2e971_JB5302381-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent / Frankfurt am Main",
-   "kategorie": "region"
-  },
-  {
    "refnr": "13635-a689a954_JB5305792-S",
    "titel": "Praktikant (m/w/d) Pharmazie/Naturwissenschaften/Life Sciences - Mai 2027",
    "beruf": "Pharmazeut/in",
@@ -271,6 +256,21 @@
    "bekannt": true,
    "abfrage": "Praktikant / Frankfurt am Main",
    "kategorie": "region"
+  },
+  {
+   "refnr": "13635-1fa2e971_JB5302381-S",
+   "titel": "Werkstudent*in (all gender) IT Security / Informationssicherheit",
+   "beruf": "Informatiker/in",
+   "arbeitgeber": "usd AG",
+   "ort": "51149 Köln",
+   "region": "NORDRHEIN_WESTFALEN",
+   "veroeffentlicht": "2026-12-07",
+   "art": "PRAKTIKUM_TRAINEE",
+   "vollzeit": false,
+   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1fa2e971_JB5302381-S",
+   "bekannt": true,
+   "abfrage": "Werkstudent Informationssicherheit / bundesweit",
+   "kategorie": "remote"
   },
   {
    "refnr": "12465-1637378-2-S",
@@ -352,8 +352,8 @@
    "titel": "Werkstudent Qualitäts- und Umweltmanagement (m/w/d)",
    "beruf": "Qualitätskontrolleur/in",
    "arbeitgeber": "secunet Security Networks AG",
-   "ort": "10559 Berlin",
-   "region": "BERLIN",
+   "ort": "45138 Essen, Ruhr",
+   "region": "NORDRHEIN_WESTFALEN",
    "veroeffentlicht": "2026-11-30",
    "art": "ARBEIT",
    "vollzeit": false,
@@ -497,21 +497,6 @@
    "externeUrl": "http://www.arbeitsagentur.de"
   },
   {
-   "refnr": "12265-525718_JB5304138-S",
-   "titel": "Werkstudent Informationssicherheit (m/w/d)",
-   "beruf": "Informatiker/in",
-   "arbeitgeber": "FERCHAU Management GmbH",
-   "ort": "51643 Gummersbach",
-   "region": "NORDRHEIN_WESTFALEN",
-   "veroeffentlicht": "2026-11-23",
-   "art": "ARBEIT",
-   "vollzeit": true,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-525718_JB5304138-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent Informationssicherheit / bundesweit",
-   "kategorie": "remote"
-  },
-  {
    "refnr": "15120-1512883-2-S",
    "titel": "Calling Pharmacy Students: Your First Step into Clinical Research - Internship Opportunity",
    "beruf": "Pharmazeut/in",
@@ -546,27 +531,6 @@
    "bekannt": true,
    "abfrage": "Werkstudent / Frankfurt am Main",
    "kategorie": "region"
-  },
-  {
-   "refnr": "10001-1004026836-S",
-   "titel": "Pharmaziepraktikum Analytical Development & Quality Control (m/w/d)",
-   "beruf": "Pharmazeut/in",
-   "arbeitgeber": "Elanco Animal Health GmbH",
-   "ort": "40789 Monheim am Rhein",
-   "region": "NORDRHEIN_WESTFALEN",
-   "veroeffentlicht": "2026-11-17",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": true,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004026836-S",
-   "bekannt": false,
-   "abfrage": "Regulatory Affairs / bundesweit",
-   "kategorie": "bundesweit",
-   "beschreibung": "**Pharmaziepraktikum Analytical Development & Quality Control (m/w/d)** **Ihre Rolle:** Im Rahmen Ihres Pharmaziepraktikums gemäß § 4 AAppO unterstützen Sie die technische Entwicklung synthetischer Wirkstoffe im Bereich Analytical Development & Quality Control. Sie sammeln praktische Erfahrungen in der analytischen Methodenentwicklung, der pharmazeutischen Entwicklung und der Herstellung innovativer Tierarzneimittel. Dabei erhalten Sie Einblicke in den gesamten Lebenszyklus von Tierarzneimitteln sowie in angrenzende Bereiche wie CMC, Regulatory Affairs, Projektmanagement, Formulierungsentwicklung und Packaging. **Ihre Aufgaben:** - Durchführen chemischer und physikalisch-chemischer Analysen zur Methodenentwicklung und -validierung sowie zur Charakterisierung von Wirk- und Hilfsstoffen - Unterstützen bei der pharmazeutischen Entwicklung und Herstellung neuartiger Tierarzneimittel mit Fokus auf physikalisch-chemische und biopharmazeutische Eigenschaften - Konzipieren, Durchführen und Auswerten laboranalytischer Versuchsreihen - Aufbereiten, Visualisieren und Interpretieren von Mess- und Analysedaten mit computergestützten Methoden - Mitarbeit im Tagesgeschäft und in Projekten sowie fundierte Dokumentation der Ergebnisse in einem Abschlussbericht **Was Sie mitbringen:** - Zum Praktikumsbeginn erfolgreich abgeschlossenes zweites Staatsexamen im Studiengang Pharmazie. - Ausgeprägtes Interesse an analytischen oder formulierungstechnologischen Fragestellungen. - Sicherer Umgang mit Microsoft Office. - Sehr gute Englischkenntnisse in Wort und Schrift. - Eigenverantwortliche, zielorientierte und zuverlässige Arbeitsweise sowie Freude an der Zusammenarbeit im Team. **WEITERE INFORMATIONEN:** - Wir bieten Ihnen die Möglichkeit eines Pflichtpraktikums gemäß der geltenden Prüfungs- beziehungsweise Studienordnung. - Der Beginn des Praktikums ist im November oder Mai möglich. - Die Praktikumsdauer richtet sich nach den Vorgaben Ihrer Prüfungs- beziehungsweise Studienordnung. - Während Ihres Praktikums werden Sie durch erfahrene Mitarbeiterinnen und Mitarbeiter umfassend betreut und können Ihr theoretisches Wissen in der praktischen Arbeit vertiefen.",
-   "arbeitszeit": "Vollzeit",
-   "homeoffice": null,
-   "vertragsdauer": "BEFRISTET",
-   "externeUrl": "http://www.arbeitsagentur.de",
-   "remoteMoeglich": false
   }
  ]
 }
