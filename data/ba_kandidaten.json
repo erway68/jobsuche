@@ -1,10 +1,30 @@
 {
- "aktualisiert": "2026-12-18T10:34:23.592Z",
+ "aktualisiert": "2026-12-19T10:03:29.151Z",
  "tage": 30,
- "roh": 2950,
- "anzahl": 28,
+ "roh": 2960,
+ "anzahl": 27,
  "fehler": 0,
  "stellen": [
+  {
+   "refnr": "12649-1666040-1-S",
+   "titel": "Werkstudent - Commercial Readiness (m/w/d)",
+   "beruf": "Pharmazeut/in",
+   "arbeitgeber": "Merck KGaA",
+   "ort": "64293 Darmstadt",
+   "region": "HESSEN",
+   "veroeffentlicht": "2026-12-18",
+   "art": "PRAKTIKUM_TRAINEE",
+   "vollzeit": false,
+   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12649-1666040-1-S",
+   "bekannt": false,
+   "abfrage": "Werkstudent / Frankfurt am Main",
+   "kategorie": "region",
+   "beschreibung": "Entfalte das Besondere mit uns! Sind Sie bereit, neue Wege zu gehen, Herausforderungen zu meistern und Neues zu entdecken? Wir wissen, dass Sie große Pläne haben – und die haben wir auch! Unsere Kolleg:innen auf der ganzen Welt lieben es, mit Wissenschaft und Technologie innovativ zu sein und das Leben der Menschen durch unsere Lösungen zu bereichern. Gemeinsam haben wir Großes im Sinn und engagieren uns mit Leidenschaft für Menschen, Kund:innen, Patient:innen und die Erde, auf der wir leben. Deshalb sind wir stets auf der Suche nach neugierigen Köpfen, die sich vorstellen können, mit uns Großartiges zu erreichen. Gemeinsam für Patienten wollen wir in unserem Unternehmensbereich Healthcare dazu beitragen, Leben zu schaffen, zu verbessern und zu verlängern – das ist unser Daseinszweck. Wir entwickeln Medikamente, intelligente Geräte und innovative Technologien in Therapiegebieten wie der Onkologie, Neurologie und Fruchtbarkeit. Unsere Teams auf 6 Kontinenten arbeiten mit Leidenschaft und unablässiger Neugier zusammen, um Patientinnen und Patienten in jeder Lebensphase zu unterstützen. Verstärken Sie unser Healthcare-Team und werden Sie Teil einer vielfältigen, integrativen und flexiblen Arbeitskultur und profitieren Sie von hervorragenden Möglichkeiten zur persönlichen Entwicklung sowie internationalen Karrierechancen. Standort: Darmstadt | Umfang: bis zu 20h/Woche | Start: ab Feb. 2027 möglich Ihre Aufgaben Als Werkstudent (m/w/d) im Bereich Commercial Readiness übernehmen Sie administrative, fachspezifische sowie bereichsbezogene Tätigkeiten und wirken in der pharmazeutischen Technologie mit. Wir legen großen Wert darauf, dass Sie Ihr bisheriges Wissen aus dem Studium einbringen und aktiv in die Aufgaben eingebunden werden: - Statistische Auswertung pharmazeutischer Produktionsprozesse (flüssige & feste Arzneiformen) - Enger fachlicher Austausch mit den Produktionsbetrieben zur Einordnung und Bewertung der Ergebnisse - Mitarbeit in produktbezogenen Projekten sowie Unterstützung von Projektmanagement-Abläufen - Literaturrecherche und wissenschaftliche Aufbereitung relevanter Themen Ihre Qualifikationen - Studium in Pharmazie, Verfahrenstechnik, Chemietechnik, Pharmatechnik, Mathematik, Chemie, Physik oder einem vergleichbaren MINT-Studiengang - Immatrikuliert und Grundstudium abgeschlossen - Sehr gute Statistikkenntnisse - Sicherer Umgang mit MS Office (Word, Excel, PowerPoint) - Erfahrung mit Statistik Software (Z.B. Minitab) sowie ChatGPT oder Claude - Sehr gute (C1) Englischkenntnisse in Wort und Schrift - Eigenverantwortliche, engagierte Arbeitsweise und Freude an der Teamarbeit Was können Sie bei uns erwarten? Wir sind neugierige Köpfe, die ein breites Spektrum an Hintergründen, Perspektiven und Lebenserfahrungen mitbringen. Wir sind überzeugt, dass diese Vielfalt außergewöhnliche Leistung und Innovation fördert und unsere Fähigkeit stärkt, in Wissenschaft und Technologie an der Spitze zu stehen. Wir setzen uns dafür ein, dass alle Menschen ",
+   "arbeitszeit": "Teilzeit vormittags, Teilzeit nachmittags, Teilzeit abends",
+   "homeoffice": false,
+   "vertragsdauer": "KEINE_ANGABE",
+   "externeUrl": "www.merckgroup.com"
+  },
   {
    "refnr": "12265-518632_JB5324528-S",
    "titel": "Werkstudent HR/Recruiting (m/w/d) in Pharma / Life Science",
@@ -258,21 +278,6 @@
    "kategorie": "region"
   },
   {
-   "refnr": "13635-1fa2e971_JB5302381-S",
-   "titel": "Werkstudent*in (all gender) IT Security / Informationssicherheit",
-   "beruf": "Informatiker/in",
-   "arbeitgeber": "usd AG",
-   "ort": "51149 Köln",
-   "region": "NORDRHEIN_WESTFALEN",
-   "veroeffentlicht": "2026-12-07",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-1fa2e971_JB5302381-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent Informationssicherheit / bundesweit",
-   "kategorie": "remote"
-  },
-  {
    "refnr": "12465-1637378-2-S",
    "titel": "Werkstudent (w/m/d) Qualitätsmanagement & Digitalisierung",
    "beruf": "Wirtschaftsinformatiker/in (Hochschule)",
@@ -516,21 +521,6 @@
    "vertragsdauer": "KEINE_ANGABE",
    "externeUrl": "https://jobs.thermofisher.com/de/de",
    "remoteMoeglich": false
-  },
-  {
-   "refnr": "10001-1004034647-S",
-   "titel": "Werkstudent (m/w/d) Digitalisierung & Prozessentwicklung im Qualitätsmanagement",
-   "beruf": "IT-Qualitätssicherungskoordinator/in",
-   "arbeitgeber": "Yageo Nexensos GmbH",
-   "ort": "63801 Kleinostheim",
-   "region": "BAYERN",
-   "veroeffentlicht": "2026-11-18",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004034647-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent / Frankfurt am Main",
-   "kategorie": "region"
   }
  ]
 }
