@@ -1,7 +1,7 @@
 {
- "aktualisiert": "2026-12-21T11:49:49.904Z",
+ "aktualisiert": "2026-12-22T11:37:16.206Z",
  "tage": 30,
- "roh": 2958,
+ "roh": 2981,
  "anzahl": 26,
  "fehler": 0,
  "stellen": [
@@ -267,21 +267,6 @@
    "kategorie": "region"
   },
   {
-   "refnr": "12465-1637378-2-S",
-   "titel": "Werkstudent (w/m/d) Qualitätsmanagement & Digitalisierung",
-   "beruf": "Wirtschaftsinformatiker/in (Hochschule)",
-   "arbeitgeber": "Siemens AG",
-   "ort": "80538 München",
-   "region": "BAYERN",
-   "veroeffentlicht": "2026-12-02",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": true,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1637378-2-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent Qualitätsmanagement / bundesweit",
-   "kategorie": "remote"
-  },
-  {
    "refnr": "10001-1004089734-S",
    "titel": "Werkstudent/in Laborant/in Qualitätskontrolle (h/m/d)",
    "beruf": "Qualitätskontrolleur/in",
@@ -427,6 +412,27 @@
    "vertragsdauer": "UNBEFRISTET",
    "externeUrl": "www.finest-jobs.com",
    "remoteMoeglich": true
+  },
+  {
+   "refnr": "12708-1657421-1-S",
+   "titel": "Pharmaziepraktikant*in bei der Bayer Vital GmbH (alle Geschlechter)",
+   "beruf": "Pharmazeut/in",
+   "arbeitgeber": "Bayer AG Pharmaceuticals",
+   "ort": "51373 Leverkusen",
+   "region": "NORDRHEIN_WESTFALEN",
+   "veroeffentlicht": "2026-11-24",
+   "art": "PRAKTIKUM_TRAINEE",
+   "vollzeit": true,
+   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12708-1657421-1-S",
+   "bekannt": false,
+   "abfrage": "Regulatory Affairs / bundesweit",
+   "kategorie": "bundesweit",
+   "beschreibung": "At Bayer, we believe work should matter. Every day, our teams push toward a future where \"Health for all, Hunger for none\" is within reach, and every role, from the lab to the field to the boardroom, helps us get there. We give people the ownership to shape outcomes, the support to grow through new skills and experiences, and a global community where different perspectives are valued. If you want your work to count and the room to become your best, you'll find it here. We’re changing the way we work at Bayer, for higher productivity, faster innovation, and better results. We call it Dynamic Shared Ownership (DSO). Learn more about what DSO will mean for you in your new role here [https://www.bayer.com/en/strategy/strategy](https://www.bayer.com/en/strategy/strategy) DEINE AUFGABEN UND LERNFELDER - Absolvierung des Pharmaziepraktikums gemäß § 4 der Approbationsordnung für Apotheker (alle Geschlechter) in den Bereichen verschreibungspflichtige Arzneimittel und OTC Arzneimittel. - Mitwirkung bei der Lebenszyklus-Gestaltung von verschreibungspflichtigen & verschreibungsfreien Produkten in unterschiedlichen Phasen und Abteilungen, z.B. Medical Affairs, Pharmakovigilanz, Regulatory Affairs in Kooperation mit Market Access und Health Policy, Marketing, Qualitätsmanagement - Erarbeitung medizinisch-wissenschaftlicher Inhalte und Unterstützung bei wissenschaftlicher Information unterschiedlicher Zielgruppen unter Beachtung relevanter Gesetze und Kodizes (AMG, HWG, FSA etc. ) - Umfangreiche Anwendung moderner Analysetools und künstlicher Intelligenz sowie Weiterbildung in diesen Bereichen - Mitwirkung bei der Weiter-/Entwicklung und inhaltlichen Gestaltung von digitalen Aktivitäten und Projekten (Social Media, Webseiten) - Differenzierte Betrachtung des medizinischen Umfeldes der jeweiligen Indikationsgebiete (Leitlinien, Online-Plattformen, Wettbewerber) - Vielseitige Netzwerkmöglichkeiten und abteilungsübergreifende Zusammenarbeit WAS DU MITBRINGST - Abgeschlossenes zweites Staatsexamen im Studiengang Pharmazie zum Praktikumsbeginn - Erste Erfahrung oder ausgeprägtes Interesse für den bevorzugten Fachbereich - Eigenverantwortliche und zielorientierte Arbeitsweise sowie gute kommunikative Fähigkeiten - Zuverlässigkeit und Freude an der Arbeit im Team - Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift WAS WIR BIETEN Unser Leistungspaket ist flexibel, wertschätzend und auf deine Lebensweise zugeschnitten, denn: Was dir wichtig ist, ist uns wichtig! - Bei einer Vollzeitbeschäftigung erwartet Sie eine attraktive Vergütung von 2.395 € brutto pro Monat - Je nach Art der Arbeit und in Absprache mit deinem Vorgesetzten sind verschiedene flexible Arbeitszeitmodelle möglich. - Deine Weiterentwicklung fördern wir durch Zugang zu Lernmöglichkeiten wie LinkedIn Learning und unserer Sprachlernplattform Education First. - Deine Gesundheit und einen selbstfürsorglichen Lebensstil unterstützen wir, durch unsere Gesundheitsplattform #machfit. - Nachhaltige Mob",
+   "arbeitszeit": "Vollzeit",
+   "homeoffice": false,
+   "vertragsdauer": "BEFRISTET",
+   "externeUrl": "www.karriere.bayer.de",
+   "remoteMoeglich": false
   },
   {
    "refnr": "10000-1208781182-S",
