@@ -1,8 +1,8 @@
 {
- "aktualisiert": "2026-12-25T11:32:06.650Z",
+ "aktualisiert": "2026-12-26T10:59:49.045Z",
  "tage": 30,
- "roh": 2973,
- "anzahl": 22,
+ "roh": 2972,
+ "anzahl": 21,
  "fehler": 0,
  "stellen": [
   {
@@ -391,27 +391,6 @@
    "bekannt": true,
    "abfrage": "Werkstudent Qualitätsmanagement / bundesweit",
    "kategorie": "remote"
-  },
-  {
-   "refnr": "12811-2385672-S",
-   "titel": "Werkstudent Produktentwicklung (m/w/d), christiani.de",
-   "beruf": "Techniker/in - Lebensmitteltechnik (Produktentwicklung und Qualitätsmanagement)/Bachelor Professional in Technik",
-   "arbeitgeber": "Dr.-Ing. Paul Christiani GmbH & Co. KG",
-   "ort": "78464 Konstanz",
-   "region": "BADEN_WUERTTEMBERG",
-   "veroeffentlicht": "2026-11-25",
-   "art": "ARBEIT",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2385672-S",
-   "bekannt": false,
-   "abfrage": "Werkstudent Qualitätsmanagement / bundesweit",
-   "kategorie": "remote",
-   "beschreibung": "Christiani - Wir bilden voraus Bildung ist das, was Sie mitbringen. Freiraum zum Lernen und Wachsen das, was Sie bei Christiani bekommen. Als Pioniere der technischen Aus- und Weiterbildung bieten wir Ihnen beste Voraussetzungen, Ihr Wissen einzubringen und Ihr Können auszubauen. Für eine Welt, in der wir lebenslang lernen können. Gemeinsam mit - und von Ihnen. Diese Kenntnisse sind bei uns gefragt Mechatronik SPS-Programmierung Elektrotechnik/Elektronik Schaltungs- und Leiterplattendesign (KiCAD) Maschinensicherheit Mikrocontroller (Arduino, Raspberry Pi, STM32) Gebäudeautomation Informatik / Softwareentwicklung Das bringen Sie mit Erste Erfahrungen oder fundierte Kenntnisse in einem oder mehreren der genannten Bereiche Eigeninitiative, technisches Verständnis und Teamgeist Interesse an vielseitigen technischen Aufgabenstellungen Was Sie erwartet Abwechslungsreiche, spannende Aufgaben in der Produktentwicklung Ein engagiertes Team, das Sie unterstützt Flexible Arbeitszeiten und praxisnahe Einblicke Entfalten Sie Ihr Potenzial in einem praxisnahen Umfeld Ihre Vorteile bei Christiani Moderne Geschäftsausstattung Mobiles Arbeiten möglich Flexible Arbeitszeitmodelle für eine ausgeglichene Work-Life-Balance Regelmäßige Firmenevents für optimales Teambuilding Kostenlose Kaltgetränke und Kaffeespezialitäten Zuschuss zum warmen Mittagessen Gesundheitskurse, Hansefit Kostenlose Parkplätze und optimale Anbindung an öffentliche Verkehrsmittel Mittagspause am See - arbeiten wo andere Urlaub machen und vieles mehr",
-   "arbeitszeit": "Teilzeit vormittags, Teilzeit nachmittags",
-   "homeoffice": false,
-   "vertragsdauer": "UNBEFRISTET",
-   "externeUrl": "www.finest-jobs.com",
-   "remoteMoeglich": true
   }
  ]
 }
