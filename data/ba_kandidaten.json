@@ -1,8 +1,8 @@
 {
- "aktualisiert": "2026-12-26T10:59:49.045Z",
+ "aktualisiert": "2026-12-27T11:10:52.915Z",
  "tage": 30,
- "roh": 2972,
- "anzahl": 21,
+ "roh": 2974,
+ "anzahl": 19,
  "fehler": 0,
  "stellen": [
   {
@@ -333,21 +333,6 @@
    "externeUrl": "http://www.arbeitsagentur.de"
   },
   {
-   "refnr": "13348-1659313-1-S",
-   "titel": "Praktikum im Bereich Compliance Data Management zur Projektunterstützung der cimoio...",
-   "beruf": "Informatiker/in",
-   "arbeitgeber": "Deutsche Lufthansa AG",
-   "ort": "60549 Frankfurt am Main",
-   "region": "HESSEN",
-   "veroeffentlicht": "2026-11-30",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": true,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1659313-1-S",
-   "bekannt": true,
-   "abfrage": "Praktikum / Frankfurt am Main",
-   "kategorie": "region"
-  },
-  {
    "refnr": "19410-2339906-S",
    "titel": "Werkstudent Qualitäts- und Umweltmanagement (m/w/d)",
    "beruf": "Qualitätskontrolleur/in",
@@ -376,21 +361,6 @@
    "bekannt": true,
    "abfrage": "Werkstudent / Frankfurt am Main",
    "kategorie": "region"
-  },
-  {
-   "refnr": "10001-1004076473-S",
-   "titel": "Werkstudent (m/w/d) Qualitätsmanagement",
-   "beruf": "Qualitätsmanager/in",
-   "arbeitgeber": "Willke Holding GmbH",
-   "ort": "21357 Wittorf, Kreis Lüneburg",
-   "region": "NIEDERSACHSEN",
-   "veroeffentlicht": "2026-11-26",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": false,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076473-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent Qualitätsmanagement / bundesweit",
-   "kategorie": "remote"
   }
  ]
 }
