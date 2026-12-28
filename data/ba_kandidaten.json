@@ -1,7 +1,7 @@
 {
- "aktualisiert": "2026-12-27T11:10:52.915Z",
+ "aktualisiert": "2026-12-28T13:06:05.690Z",
  "tage": 30,
- "roh": 2974,
+ "roh": 2966,
  "anzahl": 19,
  "fehler": 0,
  "stellen": [
@@ -92,15 +92,9 @@
    "art": "ARBEIT",
    "vollzeit": false,
    "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-10922172v1-S",
-   "bekannt": false,
+   "bekannt": true,
    "abfrage": "Werkstudent Datenschutz / bundesweit",
-   "kategorie": "remote",
-   "beschreibung": "**Rolle und Aufgaben** - Unterstützung des Teams und Beratung verschiedener Fachbereiche zu Datenschutzthemen - Mitwirkung bei der Einführung von Tools oder Vorlagen zur Beschreibung von Datenverarbeitungen - Sichtung von Email-Anfragen im Gruppenpostfach und Erstprüfung - Prüfung und Aktualisierung von Vereinbarungen zur Auftragsverarbeitung - Betreuung zentraler Archive von Datenschutzdokumenten sowie Beobachtung und Recherche zu aktuellen datenschutzrechtlichen Fragestellungen **Profil und Qualifikationen** - Studium in Rechtswissenschaften - Interesse am Datenschutz und idealerweise bereits erste Kenntnisse im Datenschutzrecht - Ausgeprägtes analytisches Denkvermögen sowie eine selbstständige und sorgfältige Arbeitsweise - Gute Kenntnisse in gängigen Windows Office Anwendungen sowie Fähigkeit, auf kreative Art und Weise, komplexe und herausfordernde Zusammenhänge zu erkennen - Teamfähigkeit und Flexibilität im Hinblick auf zeitlichen Einsatz und zugewiesene Aufgaben **Angebot und Rahmenbedingungen** für 20 Std. die Woche und befristet für 3 Monate **Eine spannende Aufgabe, in der Sie Ihr Expertenwissen einbringen können** Wachsen Sie mit uns gemeinsam! Wir bieten Raum, um füreinander und miteinander die Zukunft von ERGO zu gestalten. Da Sie zur erfolgreichen Entwicklung von ERGO beitragen, können Sie von uns als Arbeitgeber einiges erwarten, zum Beispiel flexible Arbeitszeiten, Möglichkeiten zur Entwicklung, eine faire Vergütung und sogar gratis Heißgetränke und Wasser. Mobiles Arbeiten ist bis zu 50 Prozent der monatlichen Arbeitszeit möglich und bietet Ihnen ein hohes Maß an Flexibilität. Wir bieten Ihnen die Unterstützung, die Sie benötigen, um Ihr volles Potential zu entfalten sowie Ihre Arbeit und Ihr Privatleben passend vereinbaren zu können. Wir kümmern uns um Sie! **Über uns** ERGO ist eine der führenden internationalen Versicherungsgruppen und in über 20 Ländern weltweit aktiv. Bei uns erwarten Sie ein modernes Arbeitsumfeld, vielfältige Entwicklungschancen und verantwortungsvolle Aufgaben, an denen Sie persönlich und fachlich wachsen können. Gestalten Sie mit uns die Zukunft der Versicherung neu – mit einem gemeinsamen Ziel: Menschen zu helfen, ihr Leben mutiger und besser zu gestalten. **Gemeinsam wachsen** Bei ERGO erleben Sie gelebte Vielfalt und haben die Chance, mit Menschen aus verschiedenen Ländern und Fachbereichen zusammenzuarbeiten. Ihren Entwicklungsweg gestalten Sie selbst – mit Seminaren, Programmen, Netzwerkformaten, Sprachkursen, E‑Learnings und Lernen im Job. Unsere starken nationalen und internationalen Strukturen eröffnen Ihnen dafür vielfältige und flexible Karrierewege. **Bewerbungsfrist** Keine. So lange diese Stellenanzeige online ist, freuen wir uns auf Ihre Bewerbung. Menschen mit Behinderung werden bei gleicher Eignung bevorzugt eingestellt. Wir freuen uns auf Ihre Bewerbung!",
-   "arbeitszeit": "Teilzeit vormittags",
-   "homeoffice": null,
-   "vertragsdauer": "KEINE_ANGABE",
-   "externeUrl": "ergo.com",
-   "remoteMoeglich": true
+   "kategorie": "remote"
   },
   {
    "refnr": "10001-1004162610-S",
@@ -333,6 +327,21 @@
    "externeUrl": "http://www.arbeitsagentur.de"
   },
   {
+   "refnr": "13348-1659313-1-S",
+   "titel": "Praktikum im Bereich Compliance Data Management zur Projektunterstützung der cimoio...",
+   "beruf": "Informatiker/in",
+   "arbeitgeber": "Deutsche Lufthansa AG",
+   "ort": "60549 Frankfurt am Main",
+   "region": "HESSEN",
+   "veroeffentlicht": "2026-11-30",
+   "art": "PRAKTIKUM_TRAINEE",
+   "vollzeit": true,
+   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1659313-1-S",
+   "bekannt": true,
+   "abfrage": "Praktikum / Frankfurt am Main",
+   "kategorie": "region"
+  },
+  {
    "refnr": "19410-2339906-S",
    "titel": "Werkstudent Qualitäts- und Umweltmanagement (m/w/d)",
    "beruf": "Qualitätskontrolleur/in",
@@ -346,21 +355,6 @@
    "bekannt": true,
    "abfrage": "Werkstudent Qualitätsmanagement / bundesweit",
    "kategorie": "remote"
-  },
-  {
-   "refnr": "10001-1004082124-S",
-   "titel": "Werkstudent Quality Assurance (m/w/d)",
-   "beruf": "Fachkraft - Qualitätssicherung/-management",
-   "arbeitgeber": "Grifols Deutschland GmbH",
-   "ort": "60528 Frankfurt am Main",
-   "region": "HESSEN",
-   "veroeffentlicht": "2026-11-27",
-   "art": "PRAKTIKUM_TRAINEE",
-   "vollzeit": true,
-   "link": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004082124-S",
-   "bekannt": true,
-   "abfrage": "Werkstudent / Frankfurt am Main",
-   "kategorie": "region"
   }
  ]
 }
